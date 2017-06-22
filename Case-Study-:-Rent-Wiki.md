@@ -6,7 +6,7 @@ Rent.com is one of the leading property searching and listing website that helps
 ## **The Challenge**
 Couple of significant challenges we have addressed in this case study as follows  
 
-     * Assist renters to find the right property information from several choices in short time  
+     * Assist renters to find the right property information in a short span  
      * Assist property owners to list their properties using simplified listing process  
 
 ## **The Process**
