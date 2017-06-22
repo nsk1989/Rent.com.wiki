@@ -14,8 +14,8 @@ The process followed to design the best possible solution to assist renters and 
 ## **Research Phase**
 In research phase we have conducted competitive analysis, heuristic analysis, and user interviews.  
 
-         * Competitive analysis to understand the competitors and the rent.com market stand  
-         * Heuristic analysis to identify usability issues exist in the website  
-         * User interviews to understand the needs and frustrations of renters & property owners  
+    * Competitive analysis to understand the competitors and the rent.com market stand  
+    * Heuristic analysis to identify usability issues exist in the website  
+    * User interviews to understand the needs and frustrations of renters & property owners  
 
  
