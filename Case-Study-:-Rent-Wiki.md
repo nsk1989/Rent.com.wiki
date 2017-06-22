@@ -1,6 +1,6 @@
-**# Welcome to the Rent.com wiki!**
 
-**## About Rent.com**
+
+## **About Rent.com**
 Rent.com is one of the leading property searching and listing website that helps renters and owners to find and list the property respectively
 
 ## **Challenge**
