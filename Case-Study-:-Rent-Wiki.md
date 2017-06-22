@@ -20,5 +20,5 @@ In research phase we have conducted competitive analysis, heuristic analysis, an
 
     * Heuristic analysis to identify usability issues exist in the website  
 
-    * User interviews to understand the needs and frustrations of renters & property owners   
+    * User interviews to understand the needs and frustrations of renters & property owners
  
